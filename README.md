@@ -2,6 +2,8 @@
 
 An early Angular storefront scaffold retained as a frontend learning project.
 
+> **Historical example · 2019.** The setup below describes the original toolchain. Use an isolated local environment for this project. For the cart and checkout exercise, see [SportsStoreDraft](https://github.com/Sunagatov/SportsStoreDraft).
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -46,13 +48,3 @@ and workspace configuration come from a later Angular CLI scaffold. The
 `postinstall` script also expects a typings configuration that is not included.
 These pieces need to be reconciled before this checkout can be treated as a
 reproducible application; the commands above describe the existing scripts.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
