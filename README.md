@@ -1,23 +1,40 @@
-# Sports Store
+<div align="center">
+  <h1>Sports Store</h1>
+  <p><strong>🏪 Explore the starter components, routing and build configuration of an early Angular storefront.</strong></p>
+  <p>
+    <a href="#repository-map">🗂️ Repository map</a> ·
+    <a href="#toolchain-status">🧰 Toolchain</a> ·
+    <a href="https://github.com/Sunagatov/SportsStoreDraft">🛒 Cart exercise</a> ·
+    <a href="https://github.com/Sunagatov/SportsStore/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="package.json"><img alt="Angular" src="https://img.shields.io/badge/Angular-B42348?style=flat-square"></a>
+    <a href="package.json"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-245CA6?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-An early Angular storefront scaffold retained as a frontend learning project.
+> 🕰️ **2019 project.** The instructions use the original toolchain. Use an isolated local environment.
 
-> **Historical example · 2019.** The setup below describes the original toolchain. Use an isolated local environment for this project. For the cart and checkout exercise, see [SportsStoreDraft](https://github.com/Sunagatov/SportsStoreDraft).
+## 🧭 Two storefront exercises
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+| If you want to study… | Start with… |
+| --- | --- |
+| How Angular connects the root component to its module | [Root component](src/app/app.component.ts) and [application module](src/app/app.module.ts) |
+| How browser navigation is configured | [Routing module](src/app/app-routing.module.ts) |
+| How the cart and checkout work | [SportsStoreDraft](https://github.com/Sunagatov/SportsStoreDraft) |
+
+Read the [toolchain notes](#toolchain-status) before installing dependencies. The starter mixes two generations of Angular tooling.
 
 ## Current state
 
 The repository contains an Angular starter component, routing/module files and
 development-server configuration. It does not yet implement a working product
 catalogue, cart or checkout.
-
-For the more developed catalogue/cart exercise, see
-[SportsStoreDraft](https://github.com/Sunagatov/SportsStoreDraft).
 
 ## Repository map
 
